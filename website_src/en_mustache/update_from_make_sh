@@ -5,9 +5,16 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 
 echo "UPDATING FROM MAKE "${BASH_SOURCE[0]}
 
+PREFIX=`date +"%Y_%m_%d_%Hh_%Mm_"`
+NAV=nav_all_flesh.mustache
+TEXT=text_all_flesh.mustache
+
 cd $SCRIPT_DIR
 
-cp ../../doc/web/nav3_all_flesh.mustache ./nav_all_flesh.mustache
-cp ../../doc/web/text3_all_flesh.mustache ./text_all_flesh.mustache
+cp ./${NAV} ./bak/${PREFIX}_${NAV}
+cp ./${TEXT} ./bak/${PREFIX}_${TEXT}
+
+cp ../../doc/web/nav3_all_flesh.mustache ./${NAV}
+cp ../../doc/web/text3_all_flesh.mustache ./${TEXT}
 
 cd ${CURR_DIR}

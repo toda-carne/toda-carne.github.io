@@ -1,7 +1,16 @@
+
 Open .odm
-File > Save as > .odt
+Tools > Update > Update All
+File > Export > .odt
 
 Open .odt
 Format > Sections
-Remove all sections
+Select (with mouse) all sections in left panel.
+Hit Remove (it will remove all sections)
+Tools > Update > Update All
 save .odt
+
+Export As > Directly as PDF
+
+cd ../doc/web
+make
