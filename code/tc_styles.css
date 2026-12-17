@@ -24,6 +24,16 @@
 	src: url(../fonts/tc_icons3.ttf);
 }
 
+@font-face {
+	font-family: Cinzel_font;
+	src: url(../fonts/Cinzel.ttf);
+}
+
+@font-face {
+	font-family: Chicle_font;
+	src: url(../fonts/Chicle-Regular.ttf);
+}
+
 .has_icons {
 	font-family: tc_icons_font;
 	font-size: 1.2em;
@@ -531,5 +541,29 @@ color: white;
 
 .bold_font {
 	font-weight: bold;
+}
+
+a.in_footer {
+	font-size: 1vh;
+	color: #ffffff;
+	background-color: #000000;
+	text-decoration: none;
+}
+
+a.in_footer:visited {
+	font-size: 1vh;
+	color: #ffffff;
+	background-color: #000000;
+	text-decoration: none;
+}
+
+a.ref_joseluisquiroga {
+	font-size: 4vh;
+	font-family: Cinzel_font;
+}
+
+a.ref_joseluisquiroga:visited {
+	font-size: 4vh;
+	font-family: Cinzel_font;
 }
 
